@@ -5,7 +5,8 @@
 **Convierte una lista de fotos de rostros en un video de morphing fluido.**
 Detección facial, malla editable, canvas a tu medida y exportación a MP4, todo en una app de escritorio.
 
-`v2026.12` 
+`Latest Version` `v2026.12`
+
 <img src="docs/demo.gif" alt="Demo de Face Morphing" width="320">
 
 </div>
