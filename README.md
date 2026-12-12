@@ -5,14 +5,7 @@
 **Convierte una lista de fotos de rostros en un video de morphing fluido.**
 Detección facial, malla editable, canvas a tu medida y exportación a MP4, todo en una app de escritorio.
 
-`v2026.12` · by **NetTurner**
-
-<!-- ============================================================
-     ESPACIO PARA EL GIF
-     1. Copia el archivo a docs/demo.gif (o cambia la ruta de abajo).
-     2. Si el GIF pesa mucho para GitHub, usa la versión de 540x960.
-     ============================================================ -->
-
+`v2026.12` 
 <img src="docs/demo.gif" alt="Demo de Face Morphing" width="320">
 
 </div>
@@ -54,8 +47,9 @@ Detección facial, malla editable, canvas a tu medida y exportación a MP4, todo
 ## Instalación
 
 ```bash
-git clone https://github.com/<tu-usuario>/<tu-repositorio>.git
-cd <tu-repositorio>
+git clone https://github.com/DeveloperMonky/face-morph-opensource.git
+cd face-morph-opensource-main
+python main.py | py main.py
 
 python -m venv .venv
 # Windows
@@ -134,10 +128,3 @@ La app procesa archivos de imagen que no controlas, así que aplica estos límit
 - El video se exporta en MP4 con el códec `mp4v` a 30 fps. Para publicarlo en navegadores o redes puede ser necesario convertirlo a H.264 con ffmpeg.
 - Para el icono en la barra de tareas de Windows, coloca `icon.png` junto a `main.py`.
 
-## Licencia
-
-Define aquí la licencia del proyecto (por ejemplo MIT) y agrega el archivo `LICENSE`.
-
-## Créditos
-
-Hecho por **NetTurner**.
