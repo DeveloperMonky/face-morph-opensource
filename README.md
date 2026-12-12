@@ -128,7 +128,8 @@ La app procesa archivos de imagen que no controlas, así que aplica estos límit
 
 - El video se exporta en MP4 con el códec `mp4v` a 30 fps. Para publicarlo en navegadores o redes puede ser necesario convertirlo a H.264 con ffmpeg.
 - En caso de no detectar automáticamente la cara, se puede editar la malla del rostro.
-`MANUAL MESH`
+-```MANUAL MESH```
 <img src="docs/screen_demo_mesh.png" alt="Demo de Face Morphing" width="640">
-`LIVE DEMO`
+
+- ```LIVE DEMO ```
 <img src="docs/Morphing_demo.gif" alt="Demo de Face Morphing" width="640">
