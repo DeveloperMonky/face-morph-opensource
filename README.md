@@ -124,8 +124,11 @@ La app procesa archivos de imagen que no controlas, así que aplica estos límit
 
 > Esta es una aplicación de escritorio. Si la usas dentro de un servicio web, hace falta una capa propia de subida de archivos, rutas de salida y límites por usuario. Los módulos `face_detector.py`, `gpu_morpher.py`, `canvas_fit.py` e `image_io.py` no dependen de Qt y se pueden reutilizar.
 
-## Notas
+## SCREENSHOTS
 
 - El video se exporta en MP4 con el códec `mp4v` a 30 fps. Para publicarlo en navegadores o redes puede ser necesario convertirlo a H.264 con ffmpeg.
-- Para el icono en la barra de tareas de Windows, coloca `icon.png` junto a `main.py`.
-
+- En caso de no detectar automáticamente la cara, se puede editar la malla del rostro.
+`MANUAL MESH`
+<img src="docs/screen_demo_mesh.png" alt="Demo de Face Morphing" width="640">
+`LIVE DEMO`
+<img src="docs/Morphing_demo.gif" alt="Demo de Face Morphing" width="640">
